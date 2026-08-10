@@ -1,35 +1,20 @@
 # NOHO Denim
 
-Sitio oficial de NOHO preparado para publicarse con GitHub + Vercel.
+Sitio oficial de NOHO preparado para publicar con GitHub y Vercel.
 
-## Publicar por primera vez
+## Publicación
 
-1. Crea un repositorio vacío en GitHub.
-2. Sube **todo el contenido de esta carpeta** a la raíz del repositorio.
-3. En Vercel, elige **Add New > Project** e importa ese repositorio.
-4. Vercel detectará automáticamente **Next.js**. No necesitas cambiar Build Command, Output Directory ni otras opciones.
-5. Presiona **Deploy**.
-6. Cuando el sitio esté publicado, en **Settings > Domains** agrega el dominio de NOHO y sigue las instrucciones DNS que muestre Vercel.
+1. Sube todo el contenido de esta carpeta a la raíz del repositorio de GitHub.
+2. No subas la carpeta `node_modules` ni `.next`.
+3. En Vercel importa el repositorio y selecciona **Next.js** como Framework Preset.
+4. Deja vacíos Build Command y Output Directory para usar los valores automáticos.
+5. Publica. Cada nuevo commit en `main` actualizará automáticamente el sitio.
 
-## Actualizar el sitio
-
-Haz los cambios en el repositorio y súbelos a la rama conectada a producción. Cada `push` a esa rama generará una nueva publicación automática en Vercel.
-
-## Probar localmente
-
-Requiere Node.js 22 o superior.
+## Desarrollo local
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abre `http://localhost:3000`.
-
-## Compilar
-
-```bash
-npm run build
-```
-
-No se requieren variables de entorno para la versión actual del sitio.
+La tienda incluye catálogo, fichas por categoría, selector de tallas, carrito local y envío del pedido por WhatsApp.
