@@ -20,6 +20,8 @@ No subas estas carpetas si aparecen localmente:
 - `package.json` y `package-lock.json`: configuración compatible con Vercel.
 - `next.config.ts`, `tsconfig.json` y `next-env.d.ts`: configuración de Next.js.
 
+El repositorio no debe contener `postcss.config.mjs`: el sitio utiliza CSS estándar y esa configuración antigua intentaba cargar Tailwind innecesariamente.
+
 ## Configuración exacta en Vercel
 
 - Framework Preset: `Next.js`
